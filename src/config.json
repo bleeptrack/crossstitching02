@@ -3,7 +3,7 @@
       "my_logo": {
         "instances": {
           "logo": {
-            "location": [15, 10],
+            "location": [50, 15],
             "orientation": "N"
           }
         },
